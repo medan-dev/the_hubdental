@@ -54,7 +54,7 @@ export default function Hero({ onOpenBooking, onGoToPortal }: HeroProps) {
         </div>
 
         {/* Content Box Overlay */}
-        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-16 pb-12 pt-64 lg:py-24">
+        <div className="relative z-10 w-full px-4 sm:px-8 lg:px-16 pb-12 pt-16 sm:pt-24 lg:py-24">
           <div className="max-w-2xl bg-white p-8 sm:p-12 border border-gray-200 shadow-2xl">
             <div className="mb-6">
               <span className="text-[10px] font-mono text-gray-500 uppercase tracking-[0.2em]">
