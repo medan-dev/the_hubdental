@@ -106,15 +106,15 @@ export default function Services({ onBookService }: ServicesProps) {
       </div>
 
       {/* Services Grid */}
-      <div className="w-full px-4 sm:px-8 lg:px-16 py-12">
-        <div id="services-grid" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="w-full max-w-7xl mx-auto px-4 sm:px-8 lg:px-16 py-12">
+        <div id="services-grid" className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 md:gap-12 lg:gap-16">
           {filteredServices.map((service) => {
             const isExpanded = expandedServiceId === service.id;
             return (
               <div
                 key={service.id}
                 id={`service-card-${service.id}`}
-                className={`flex flex-col bg-white overflow-hidden rounded-none transition-all duration-200 ${
+                className={`w-full max-w-[360px] mx-auto flex flex-col bg-white overflow-hidden rounded-none transition-all duration-200 ${
                   isExpanded ? "border-2 border-[#17B8C9]" : "border border-gray-200 hover:border-[#17B8C9]"
                 }`}
               >
