@@ -1,0 +1,6 @@
+{
+  "name": "The Hub Dental Practice Kampala",
+  "description": "Enterprise-grade digital health system and modern website for The Hub Dental Practice in Kampala, Uganda, featuring secure electronic health records and automated clinical triage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
