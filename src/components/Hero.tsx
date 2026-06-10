@@ -56,11 +56,6 @@ export default function Hero({ onOpenBooking, onGoToPortal }: HeroProps) {
         {/* Content Box Overlay */}
         <div className="relative z-10 w-full px-4 sm:px-8 lg:px-16 pb-12 pt-16 sm:pt-24 lg:py-24">
           <div className="max-w-2xl bg-white p-8 sm:p-12 border border-gray-200 shadow-2xl">
-            <div className="mb-6">
-              <span className="text-[10px] font-mono text-gray-500 uppercase tracking-[0.2em]">
-                The Hub Dental Clinic | Est. 2024
-              </span>
-            </div>
 
             <h1 className="font-black text-5xl sm:text-6xl lg:text-[5rem] leading-[1.0] tracking-tighter text-gray-900 mb-6">
               Clinical<br />
