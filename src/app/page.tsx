@@ -78,7 +78,7 @@ export default function App() {
         <div className="w-full mx-auto px-4 sm:px-6 lg:px-8 py-10">
           <div className="grid grid-cols-1 md:grid-cols-4 gap-8 text-left">
             {/* Brand column */}
-            <div className="space-y-3 md:col-span-1">
+            <div className="space-y-3 md:col-span-1 flex flex-col items-center text-center md:items-start md:text-left">
               <Logo size="sm" variant="horizontal" isDarkBg={true} />
               <p className="text-xs leading-relaxed text-white/90 max-w-xs font-semibold">
                 Routine, Specialist, and Emergency dental services delivered in a bespoke, clinical environment in Kampala.
@@ -86,30 +86,33 @@ export default function App() {
             </div>
 
             {/* Ingress instructions column */}
-            <div className="space-y-3">
+            <div className="space-y-3 flex flex-col items-center text-center md:items-start md:text-left">
               <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-[#17B8C9] bg-white px-2 py-0.5  inline-block">Location</h4>
               <p className="text-xs leading-relaxed text-white/90 font-semibold">
                 Ham Shopping Mall, Floor 3 (Plot 748, Makerere Hill Road). Kampala, Uganda. Take the elevator directly to the Third Floor.
               </p>
             </div>
 
-            {/* Portal roadmap column */}
-            <div className="space-y-3">
-              <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-[#17B8C9] bg-white px-2 py-0.5  inline-block">Standards</h4>
-              <ul className="space-y-1.5 text-xs text-white/90 font-semibold uppercase font-mono">
-                <li>• Certified Digital Records</li>
-                <li>• HL7 FHIR Interoperable</li>
-                <li>• SNOMED-CT Medical Taxonomy</li>
-              </ul>
-            </div>
+            {/* Standards and Contact Wrapper for Mobile Flex */}
+            <div className="flex flex-row justify-between gap-6 md:col-span-2">
+              {/* Standards column */}
+              <div className="space-y-3 flex-1">
+                <h4 className="text-xs font-bold uppercase tracking-widest text-[#17B8C9] bg-white px-2 py-0.5 inline-block rounded-sm">Standards</h4>
+                <ul className="space-y-2 text-xs sm:text-sm text-white/90 font-medium">
+                  <li>• Certified Digital Records</li>
+                  <li>• HL7 FHIR Interoperable</li>
+                  <li>• SNOMED-CT Medical Taxonomy</li>
+                </ul>
+              </div>
 
-            {/* Contact column */}
-            <div className="space-y-3">
-              <h4 className="text-xs font-mono font-bold uppercase tracking-widest text-[#17B8C9] bg-white px-2 py-0.5  inline-block">Get In Touch</h4>
-              <div className="space-y-1 text-xs font-semibold">
-                <p className="text-white text-sm font-black tracking-tight">{CLINIC_INFO.phoneDisplay}</p>
-                <p className="text-white">info@hubdentalkampala.com</p>
-                <p className="text-white/80">Open 7 Days a week from 09:00 AM</p>
+              {/* Contact column */}
+              <div className="space-y-3 flex-1">
+                <h4 className="text-xs font-bold uppercase tracking-widest text-[#17B8C9] bg-white px-2 py-0.5 inline-block rounded-sm">Get In Touch</h4>
+                <div className="space-y-2 text-xs sm:text-sm font-medium">
+                  <p className="text-white text-sm sm:text-base font-bold tracking-tight">{CLINIC_INFO.phoneDisplay}</p>
+                  <p className="text-white break-all">info@hubdentalkampala.com</p>
+                  <p className="text-white/80">Open 7 Days a week from 09:00 AM</p>
+                </div>
               </div>
             </div>
           </div>
